@@ -15,7 +15,7 @@
 ## 三条命令复现
 
 ```bash
-git clone https://github.com/lzk060628/openpi-libero-vit-expert-open.git
+git clone https://github.com/<你的用户名>/openpi-libero-vit-expert-open.git
 cd openpi-libero-vit-expert-open
 
 bash scripts/00_setup_env.sh /root/gpufree-data   # 搭环境 + 自动打补丁 + 下权重（约 40 分钟）
