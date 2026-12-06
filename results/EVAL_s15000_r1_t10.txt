@@ -1,0 +1,40 @@
+=== LIBERO-10 评测 ===
+checkpoint: pi05_libero_vit_expert_open/vit_open_25k/15000
+replan_steps: 1
+trials_per_task: 10
+完成时间: 2026-12-05 07:41:55
+
+视频总数: 19
+成功视频: 10
+成功率(按视频): 52.6%
+
+INFO:root:# successes: 50 (56.8%)
+INFO:root:# episodes completed so far: 89
+INFO:root:# successes: 50 (56.2%)
+INFO:root:# episodes completed so far: 90
+INFO:root:# successes: 51 (56.7%)
+INFO:root:Current task success rate: 0.1
+INFO:root:Current total success rate: 0.5666666666666667
+INFO:root:# episodes completed so far: 91
+INFO:root:# successes: 52 (57.1%)
+INFO:root:# episodes completed so far: 92
+INFO:root:# successes: 53 (57.6%)
+INFO:root:# episodes completed so far: 93
+INFO:root:# successes: 54 (58.1%)
+INFO:root:# episodes completed so far: 94
+INFO:root:# successes: 55 (58.5%)
+INFO:root:# episodes completed so far: 95
+INFO:root:# successes: 55 (57.9%)
+INFO:root:# episodes completed so far: 96
+INFO:root:# successes: 56 (58.3%)
+INFO:root:# episodes completed so far: 97
+INFO:root:# successes: 57 (58.8%)
+INFO:root:# episodes completed so far: 98
+INFO:root:# successes: 58 (59.2%)
+INFO:root:# episodes completed so far: 99
+INFO:root:# successes: 59 (59.6%)
+INFO:root:# episodes completed so far: 100
+INFO:root:# successes: 60 (60.0%)
+INFO:root:Current task success rate: 0.9
+INFO:root:Current total success rate: 0.6
+INFO:root:Total success rate: 0.6

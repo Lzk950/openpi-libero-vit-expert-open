@@ -1,0 +1,14 @@
+export PROJECT_ROOT=/root/gpufree-data/openpi_libero
+export HF_HOME=$PROJECT_ROOT/.cache/huggingface
+export HF_ENDPOINT=https://hf-mirror.com
+export HF_HUB_DISABLE_XET=1
+export PIP_CACHE_DIR=$PROJECT_ROOT/.cache/pip
+export UV_CACHE_DIR=$PROJECT_ROOT/.cache/uv
+export OPENPI_DATA_HOME=$PROJECT_ROOT/.cache/openpi
+export HF_LEROBOT_HOME=$PROJECT_ROOT/.cache/huggingface
+export LIBERO_DATASET_PATH=$PROJECT_ROOT/.cache/libero
+export MUJOCO_GL=egl
+export LD_LIBRARY_PATH=/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cublas/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cusparse/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/nvtx/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cusolver/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/nccl/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/nvjitlink/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cuda_nvrtc/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cuda_runtime/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cufft/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cuda_cupti/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cudnn/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/cufile/lib:/root/gpufree-data/openpi_libero/openpi/.venv/lib/python3.11/site-packages/nvidia/curand/lib:/usr/lib/x86_64-linux-gnu:/usr/local/cuda/lib64
+export WANDB_MODE=offline
+export WANDB_CONSOLE=off
+export XLA_PYTHON_CLIENT_MEM_FRACTION=0.9

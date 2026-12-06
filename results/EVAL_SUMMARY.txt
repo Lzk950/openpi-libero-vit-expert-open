@@ -1,0 +1,19 @@
+=== Libero-10 仿真评估最终结果 (8:20关机快照) ===
+
+检查点: pi05_libero10_lora/19999 (LoRA微调, 20000步)
+完成: 74/100 episode (提前收尾)
+成功视频: 6/14
+
+各任务成功率 (每任务10次, 已完成7个):
+  任务1: 20%  put both the alphabet soup and the tomato sauce in the 
+  任务2: 30%  put both the cream cheese box and the butter in the bas
+  任务3: 0%  turn on the stove and put the moka pot on it
+  任务4: 30%  put the black bowl in the bottom drawer of the cabinet 
+  任务5: 10%  put the white mug on the left plate and put the yellow 
+  任务6: 30%  pick up the book and place it in the back compartment o
+  任务7: 0%  put the white mug on the plate and put the chocolate pu
+  平均单任务成功率: 17%
+  累计总成功率: 17%
+
+教程参考: 预期 50-70% (长视野任务), 本次结果偏低。
+详情: results/EVAL_RESULT.txt, 视频: results/eval_videos_full/

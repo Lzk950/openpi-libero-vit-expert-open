@@ -1,0 +1,75 @@
+=== Libero-10 仿真评估结果 ===
+检查点: pi05_libero_low_mem_finetune/pi05_libero10_lora/19999
+配置: libero_10, 计划 10 task x 10 trials = 100 episodes
+状态: 截止-最终快照
+快照时间: 2026-12-04 08:15:02
+
+已完成 episode: 74
+视频总数: 14 (成功 6, 失败 8)
+
+=== 各任务成功率 ===INFO:root:Current task success rate: 0.2
+INFO:root:Current total success rate: 0.2
+INFO:root:Current task success rate: 0.3
+INFO:root:Current total success rate: 0.25
+INFO:root:Current task success rate: 0.0
+INFO:root:Current total success rate: 0.16666666666666666
+INFO:root:Current task success rate: 0.3
+INFO:root:Current total success rate: 0.2
+INFO:root:Current task success rate: 0.1
+INFO:root:Current total success rate: 0.18
+INFO:root:Current task success rate: 0.3
+INFO:root:Current total success rate: 0.2
+INFO:root:Current task success rate: 0.0
+INFO:root:Current total success rate: 0.17142857142857143
+
+=== 任务列表 ===Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the alphabet soup and the tomato sauce in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+Task: put both the cream cheese box and the butter in the basket
+
+=== 评估日志尾部 ===INFO:root:# successes: 12 (16.9%)
+
+
+ 10%|█         | 1/10 [00:22<03:19, 22.17s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+INFO:root:Starting episode 2...
+INFO:root:Success: False
+INFO:root:# episodes completed so far: 72
+INFO:root:# successes: 12 (16.7%)
+
+
+ 20%|██        | 2/10 [00:44<02:56, 22.12s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+INFO:root:Starting episode 3...
+INFO:root:Success: False
+INFO:root:# episodes completed so far: 73
+INFO:root:# successes: 12 (16.4%)
+
+
+ 30%|███       | 3/10 [01:05<02:33, 21.93s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 74
+INFO:root:# successes: 13 (17.6%)
+
+
+ 40%|████      | 4/10 [01:21<01:57, 19.56s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+INFO:root:Starting episode 5...

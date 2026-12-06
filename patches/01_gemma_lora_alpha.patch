@@ -1,0 +1,13 @@
+diff --git a/src/openpi/models/gemma.py b/src/openpi/models/gemma.py
+index d1623d1..1529e52 100644
+--- a/src/openpi/models/gemma.py
++++ b/src/openpi/models/gemma.py
+@@ -93,7 +93,7 @@ def get_config(variant: Variant) -> Config:
+             num_heads=8,
+             num_kv_heads=1,
+             head_dim=256,
+-            lora_configs={"attn": lora.LoRAConfig(rank=16, alpha=16.0), "ffn": lora.LoRAConfig(rank=16, alpha=16.0)},
++            lora_configs={"attn": lora.LoRAConfig(rank=16, alpha=32.0), "ffn": lora.LoRAConfig(rank=16, alpha=32.0)},
+         )
+     if variant == "gemma_300m_lora":
+         # 311M params
