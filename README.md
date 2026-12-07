@@ -114,7 +114,7 @@ bash scripts/03_orchestrate_eval.sh               # 评测矩阵（约 4.5 小�
 │   └── verify_patches.sh        # 验证补丁是否生效
 ├── docs/
 │   ├── 坑清单.md                # 20 个坑，逐个有解法 ⭐
-│   ├── openpi_LIBERO实验报告.pdf  # 完整实验报告（35 页，给老师 / 存档）
+│   ├── openpi_LIBERO实验报告.pdf  # 完整实验报告（35 页）
 │   ├── 实验报告.md              # 报告 Markdown 源文件
 │   └── 环境版本.md              # 依赖版本清单
 └── results/
