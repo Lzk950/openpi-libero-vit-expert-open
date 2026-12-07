@@ -53,7 +53,7 @@ bash scripts/03_orchestrate_eval.sh               # 评测矩阵（约 4.5 小�
 - 成功率随训练步数**单调上升**（44→46→52→60→72%），无平台期、无过拟合
 - 最弱环节是 T9「put both moka pots on the stove」，平均仅 14.0%
 
-完整实验报告：[`docs/实验报告.pdf`](docs/实验报告.pdf)（另有 [`docs/实验报告.md`](docs/实验报告.md) 源文件）
+完整实验报告：[`docs/openpi_LIBERO实验报告.pdf`](docs/openpi_LIBERO实验报告.pdf)（35 页，另有 [`docs/实验报告.md`](docs/实验报告.md) 源文件）
 
 ---
 
@@ -114,7 +114,7 @@ bash scripts/03_orchestrate_eval.sh               # 评测矩阵（约 4.5 小�
 │   └── verify_patches.sh        # 验证补丁是否生效
 ├── docs/
 │   ├── 坑清单.md                # 20 个坑，逐个有解法 ⭐
-│   ├── 实验报告.pdf             # 完整实验报告（给老师 / 存档）
+│   ├── openpi_LIBERO实验报告.pdf  # 完整实验报告（35 页，给老师 / 存档）
 │   ├── 实验报告.md              # 报告 Markdown 源文件
 │   └── 环境版本.md              # 依赖版本清单
 └── results/
